@@ -40,6 +40,7 @@ Whatchamacallit"（ワッチャマカリット）は、名前を思い出せな�
 ・<a href="https://boyoyon.github.io/Whatchamacallit/data/ProustPhenomenon.html">特定の香りを嗅いだ瞬間、忘れていた記憶が鮮明に蘇るあれ</a><br>
 ・<a href="https://boyoyon.github.io/Whatchamacallit/data/Chronostasis.html">時計をふと見たとき秒針がなかなか動きださないあれ</a><br>
 ・<a href="https://boyoyon.github.io/Whatchamacallit/data/BarbersPole.html">床屋さんの目印のあれ (回転する看板)</a><br>
+・<a href="https://boyoyon.github.io/Whatchamacallit/data/linguistic_irony.html">「凸」は凸多角形ではない、「無口」に口がある、みたいなこと</a><br>
 ・<a href="https://boyoyon.github.io/Whatchamacallit/data/vection.html">隣の電車が動き出すと, こちらの電車が動いたように感じるあれ</a>
 <h2>な</h2>
 ・<a href="https://boyoyon.github.io/Whatchamacallit/data/numeronym.html">長い単語を文字数を使って省略するやつ</a><br>
