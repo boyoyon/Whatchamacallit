@@ -13,6 +13,8 @@ AI検索などでだいぶ便利になったが、「説明文」 → 「キー�
 Google AIによれば･･･<br>
 Whatchamacallit"（ワッチャマカリット）は、名前を思い出せないものや、名前を知らないものを指すときに使う英語の口語表現で、「あれ」「何だっけ」「あれの何ていうやつ？」といった意味合いです。「what you may call it」 (あなたがお呼びかもしれないもの) の短縮形で、何かを指しながら「えーと、あれ、なんて言うんだっけ？」というニュアンスで使われます。
 </p>
+<h2>更新項目</h2>
+・<a href="https://boyoyon.github.io/Whatchamacallit/data/linguistic_irony.html">「凸」は凸多角形ではない、「無口」に口がある、みたいなこと</a><br>
 <h2>0～9</h2>
 <h2>あ</h2>
 ・<a href="https://boyoyon.github.io/Whatchamacallit/data/BakerBakerParadox.html">相手の顔や職業などは思い出すことができるのに名前が思い出せないあれ</a><br>
